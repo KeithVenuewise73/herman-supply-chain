@@ -126,8 +126,9 @@ than replaced with a different invented figure.
 - **"Est. 1994" (nav) vs "1980" (story):** the nav/logo says *Est. 1994* (firm founding) while the
   story starts in 1980 (Keith's start in the family business). These aren't contradictory, but if
   you want them reconciled on the page, tell me which to feature.
-- **Company names in the story (XPO, Amazon):** included as *Keith's own authentic career history*,
-  per your directive. Say the word if you'd prefer a name-free treatment for any of them.
+- **Company names in the story (XPO, Amazon):** ~~included as Keith's own career history~~ **Removed
+  in the CEO Product Review revision pass** (see §7) — the story now leads with operational
+  responsibility and scale, not former-employer names.
 - **Copyright footer** still reads "© 2025" and "Version 1.0" — left as-is (not narrative).
 
 ---
@@ -137,3 +138,34 @@ than replaced with a different invented figure.
 Visual design / CSS · navigation · information architecture · page routes · the assessment tool
 logic · `dashboard.html` / `Lowes-KPI.html` · deployment · Coolify · DNS · production. This branch
 is content only, opened as a PR against a non-production branch — **not merged, not deployed.**
+
+---
+
+## 7. Revision pass — CEO Product Review #1 (about.html only)
+
+After the live Coolify preview review, two bounded content revisions were applied — About page only:
+
+**Revision #1 — Founder story rewritten to the CEO's canonical "Meet Keith Herman" narrative.**
+The hero and the entire founder-story body of `about.html` now carry the canonical voice: the
+Herman Movers moving-truck origin ("every customer had a story"); 35 years of operational
+leadership across warehouse, transportation, last-mile, fleet, inventory, routing, budgeting, P&L,
+contractor development, and transformation for family-owned and Fortune 500 organizations; the
+"the numbers tell you *what*, rarely *why*" thesis; the beyond-the-spreadsheet approach; the
+proudest accomplishment (mentoring people into owners and leaders); why HSCS exists (bridging
+operational experience with practical AI); and the closing "behind every KPI is a process / behind
+every process is a person" lines. Design, layout, and the two-column + sidebar structure preserved.
+
+**Revision #2 — Former-employer branding removed.**
+The only customer-facing credibility references to former employers were two lines in `about.html`
+(a body sentence "roles at XPO and Amazon" and a sidebar list item "National operations — XPO,
+Amazon"). Both are gone. The canonical narrative replaced the body sentence entirely; the sidebar
+line now reads "National & Fortune 500-scale operations." No XPO/Amazon references remain in any
+customer-facing page. (The "xpo"/"export" matches in `dashboard.html` / `Lowes-KPI.html` are the
+word "export" in JavaScript — not employer references; those tool pages are unchanged.)
+
+**Truth Mode:** no metrics, accomplishments, testimonials, client results, savings, or outcomes were
+invented. "Fortune 500 organizations" is the CEO's own canonical wording (a scale category, not a
+former-employer logo used for borrowed credibility).
+
+**Still not done (gate):** not merged, not deployed. The next required milestone is a **revised live
+Coolify preview** for CEO Product Review — the completion gate. Code changed ≠ phase complete.
